@@ -31,27 +31,27 @@
 		<dc:title id="title">Hamlet</dc:title>
 		<meta property="file-as" refines="#title">Hamlet</meta>
 		<dc:subject id="subject-1">Tragedies</dc:subject>
-		<dc:subject id="subject-2">Hamlet (Legendary character)--Drama</dc:subject>
-		<dc:subject id="subject-3">Kings and rulers--Succession--Drama</dc:subject>
-		<dc:subject id="subject-4">Murder victims' families--Drama</dc:subject>
-		<dc:subject id="subject-5">Fathers--Death--Drama</dc:subject>
-		<dc:subject id="subject-6">Revenge--Drama</dc:subject>
-		<dc:subject id="subject-7">Princes--Drama</dc:subject>
-		<dc:subject id="subject-8">Denmark--Drama</dc:subject>
 		<meta property="authority" refines="#subject-1">LCSH</meta>
 		<meta property="term" refines="#subject-1">sh2001009136</meta>
+		<dc:subject id="subject-2">Hamlet (Legendary character)--Drama</dc:subject>
 		<meta property="authority" refines="#subject-2">LCSH</meta>
 		<meta property="term" refines="#subject-2">sh2008105474</meta>
+		<dc:subject id="subject-3">Kings and rulers--Succession--Drama</dc:subject>
 		<meta property="authority" refines="#subject-3">LCSH</meta>
 		<meta property="term" refines="#subject-3">sh2008106310</meta>
+		<dc:subject id="subject-4">Murder victims' families--Drama</dc:subject>
 		<meta property="authority" refines="#subject-4">LCSH</meta>
 		<meta property="term" refines="#subject-4">sh2008108078</meta>
+		<dc:subject id="subject-5">Fathers--Death--Drama</dc:subject>
 		<meta property="authority" refines="#subject-5">LCSH</meta>
 		<meta property="term" refines="#subject-5">sh2008103603</meta>
+		<dc:subject id="subject-6">Revenge--Drama</dc:subject>
 		<meta property="authority" refines="#subject-6">LCSH</meta>
 		<meta property="term" refines="#subject-6">sh2008110765</meta>
+		<dc:subject id="subject-7">Princes--Drama</dc:subject>
 		<meta property="authority" refines="#subject-7">LCSH</meta>
 		<meta property="term" refines="#subject-7">sh2008109992</meta>
+		<dc:subject id="subject-8">Denmark--Drama</dc:subject>
 		<meta property="authority" refines="#subject-8">LCSH</meta>
 		<meta property="term" refines="#subject-8">sh2008114818</meta>
 		<meta property="schema:genre">Drama</meta>
